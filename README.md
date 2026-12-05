@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**pigstd/pigstd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Zemu Zhu 👋
 
-Here are some ideas to get you started:
+CS Undergraduate @ **Shanghai Jiao Tong University (ACM Class)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm interested in understanding how things work, 
+from fundamental algorithms to large-scale AI systems.
+
+- 🎓 Junior CS student at SJTU
+- 🏆 Competitive programmer & ICPC coach
+- 🔬 Exploring large language models and AI systems
